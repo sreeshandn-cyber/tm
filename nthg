@@ -1,0 +1,104 @@
+mkdir 
+cd 
+git init
+touch my file.txt
+echo "print('kk')" >>mystash.txt
+git add my stash,txt
+git commit -m "inital commit:added main.py"
+echo "print('ff')" >>mystash.txt
+git status
+git stash save"ff"
+git checkout main 
+git checkout -b target-branch
+git  stash apply
+git add .
+git stash rm "inputt enter inter validation feature"
+git stash pop
+git stash list
+git stash push -m "fhh"
+git stash list
+5.-----------
+cd
+git clone
+cd
+git fetch
+git rebase origin/main
+git rebase -i origin/main
+git rebase --abort
+git push origin main --force
+git rebase --continue
+git rebase --abort
+git status
+rm -rf .git/rebase-merge
+git status
+git push orign main --force
+6------------
+cd
+git clone
+cd
+git checkout main
+git checkout -b feature-branch
+echo "feature work" >>feature.txt
+git add .
+git commit -m ""
+git checkout main
+git merge function-branch-m "hhh"
+git merge --continue
+git checkout main
+7----------
+cd
+git clone
+cd
+git log
+tag v1.0
+git push origin v1.0
+git tag v2.0 write numbrr
+git push origin v2.0
+git tag
+git show v1.0
+git  tag v2.0
+8-------------
+cd
+git clone
+cd
+git log
+tag v1.0
+git push origin  v1.0
+git tag  v2.0 nbrr
+git tag
+git show v1.0
+git tag  v2.0
+git show v2.0
+git cherry-pick nbrr2from show v2
+git cherry pick nbbr from show v1
+git add .
+9---------
+git add .
+git log -n 1 --pretty=format:%h- %an, %ar:%s" nbrr frm show v1
+10--------
+cd
+git clone
+cd
+git log --online
+git log --pretty=%ae|%ae|%ad"
+git log --online --date=short
+git log --author="CPUTER NAME" --since="2025-12-02" --until="2025-12-16"
+11--------
+cd
+git clone
+cd
+git --online
+git log --pretty=%ae|%ae|%ad"
+git log --online --date=short
+git log --author="CPUTER NAME" --since="2025-12-02" --until="2025-12-16"
+12------------
+git log -n 5 --online
+git revert numbr
+git reset --hard same numbrr
+
+
+
+
+
+
+
