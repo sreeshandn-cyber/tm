@@ -1,3 +1,18 @@
+mkdir
+cd
+git init
+touch file.txt
+add file.txt
+git add .
+git commit -m ""
+git checkout master
+git checkout -b feature_branch
+git add .
+git commit -m ""
+git checkout master
+git merge feature_branch
+
+3--------
 mkdir 
 cd 
 git init
@@ -69,12 +84,12 @@ git tag
 git show v1.0
 git tag  v2.0
 git show v2.0
-git cherry-pick nbrr2from show v2
-git cherry pick nbbr from show v1
+git cherry-pick nbrr2from show v1
+git cherry pick nbbr from show v2
 git add .
 9---------
 git add .
-git log -n 1 --pretty=format:%h- %an, %ar:%s" nbrr frm show v1
+git log -n 1 --pretty=format:%h- %an, %ar:%s" nbrr frm show v2
 10--------
 cd
 git clone
@@ -91,9 +106,11 @@ git --online
 git log --pretty=%ae|%ae|%ad"
 git log --online --date=short
 git log --author="CPUTER NAME" --since="2025-12-02" --until="2025-12-16"
-12------------
+git log -n 5
 git log -n 5 --online
-git revert numbr
+12------------
+
+git revert abc 123 numbr
 git reset --hard same numbrr
 
 
