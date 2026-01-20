@@ -27,7 +27,10 @@ git checkout main
 git checkout -b target-branch
 git  stash apply
 git add .
-git stash rm "inputt enter inter validation feature"
+git stash -m "inputt enter inter validation feature"
+git stash list
+git stash show stash@{0}
+git stash apply stash@{1}
 git stash pop
 git stash list
 git stash push -m "fhh"
@@ -95,22 +98,22 @@ cd
 git clone
 cd
 git log --online
-git log --pretty=%ae|%ae|%ad"
-git log --online --date=short
+git log --pretty=%an vv |%ae|%ad"
+git log --oneline --date=short
 git log --author="CPUTER NAME" --since="2025-12-02" --until="2025-12-16"
 11--------
 cd
 git clone
 cd
-git --online
-git log --pretty=%ae|%ae|%ad"
-git log --online --date=short
+git log --online
+git log --pretty=%aenae|%ad"
+git log --oneline --date=short
 git log --author="CPUTER NAME" --since="2025-12-02" --until="2025-12-16"
 git log -n 5
-git log -n 5 --online
+git log -n 5 --oneline
 12------------
-
-git revert abc 123 numbr
+git log -n5 -- oneline
+git revert abc123 numbr
 git reset --hard same numbrr
 
 
